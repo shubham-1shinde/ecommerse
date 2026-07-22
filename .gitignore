@@ -105,3 +105,13 @@ failsafe-reports/
 *.swp
 *.swo
 *~
+
+# Maven downloaded binaries
+.mvn/apache-maven/
+apache-maven/
+
+# Maven build output
+target/
+
+# Ignore bin folders
+bin/
